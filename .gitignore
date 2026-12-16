@@ -1,0 +1,15 @@
+build/
+obj/
+obj_proxy/
+Debug/
+Release/
+*.obj
+*.exe
+*.dll
+*.lib
+*.exp
+*.pdb
+*.ilk
+imgui.ini
+radio_mod_log.txt
+radio_config.ini
