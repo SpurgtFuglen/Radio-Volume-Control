@@ -82,3 +82,7 @@ warning and disables itself rather than misbehaving.
 
 MIT, see [`LICENSE`](LICENSE). Bundled fonts and MinHook keep their own —
 [`THIRD_PARTY.md`](THIRD_PARTY.md). No game files are included or needed to build.
+
+## Verification
+
+portwatch-verify-s62guixzanr2
